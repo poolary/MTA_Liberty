@@ -1,0 +1,86 @@
+[
+  {
+    "ContainingType": "MTA_BackEnd.Controllers.MtaController",
+    "Method": "Login",
+    "RelativePath": "api/Mta/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "MTA_BackEnd.UsersMta.DtoLogin",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MTA_BackEnd.Controllers.MtaController",
+    "Method": "Logout",
+    "RelativePath": "api/Mta/Logout",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MTA_BackEnd.Controllers.MtaController",
+    "Method": "Register",
+    "RelativePath": "api/Mta/Register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "MTA_BackEnd.UsersMta.DtoRegister",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MTA_BackEnd.Controllers.MtaController",
+    "Method": "SendEmail",
+    "RelativePath": "api/Mta/SendEmail",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "MTA_BackEnd.UsersMta.ResetPasswordDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MTA_BackEnd.Controllers.MtaController",
+    "Method": "UpdateSenha",
+    "RelativePath": "api/Mta/UpdateSenha",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "MTA_BackEnd.UsersMta.NewPasswordDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MTA_BackEnd.Controllers.MtaController",
+    "Method": "User",
+    "RelativePath": "api/Mta/User",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

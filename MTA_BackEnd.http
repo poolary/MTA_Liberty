@@ -1,0 +1,6 @@
+@MTA_BackEnd_HostAddress = http://localhost:5207
+
+GET {{MTA_BackEnd_HostAddress}}/weatherforecast/
+Accept: application/json
+
+
