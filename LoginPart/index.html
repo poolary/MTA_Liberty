@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <meta charset="UTF-8">
+    <meta name ="Login" content="Login">
+    <meta name="author" content="Poolary">
+    <meta name="Description" content="Login page made by Poolary, a back-end developer.">
+    <head>
+        <title>Login</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js"></script>
+        <link rel="icon" href="../Images/meio-simbolo-liberty.png" type="image/png">
+    </head>
+
+    <body>
+        <nav>
+            <div class="nav-links-static" >
+                <a href="index.html">Login</a>
+            </div>
+            <div class="nav-links">
+                <a href="../Register/index.html">Register</a>
+            </div>
+                
+            <div>
+                <p class ="DoLogin"></p>
+                <p style =
+                "color: rgb(164, 164, 164); 
+                font-size: 19px;
+                position: relative;
+                left: 42px;
+                top: 150px;">
+To proceed, fill in your details below and click the login button.            </p>
+            </div>
+
+            <div>
+                <form id = "login-form" action="#" onsubmit="login(event)">
+                    <div class ="login-box">
+                        <input type="email" id="email" id="email"name="email" placeholder="Email" >
+                        <img src="../Images/mailzin.png" alt="Email Icon" id="emailIcon" style="top:254px; left: 537px; pointer-events: none;">
+                        <input type="password" id="password" id="password" name="password" placeholder="Password">
+                        <img src="../Images/eye-fill.svg" alt="Show Password" id="togglePassword" onclick="show()">
+                        <button type="submit">Login</button>
+                    </div>
+                </form>
+
+                <div> 
+                
+                <div class = "rememberMe">
+                <input type="checkbox" id="rememberMe"  name="rememberMe">
+                <label for="rememberMe">Remember me</label>
+                </div>
+
+                <div class = "line"></div>
+                <a href="../Forgot/index.html" class = "forgot-password">Forgot your password?</a>    
+                </div>
+                
+                <img src="../Images/LogoLiberty.png" alt="Liberty" class="LogoLiberty" >
+
+                <div class = "social-icons">
+                    <a href ="https://github.com/poolary" target="_blank">
+                        <img src="../Images/github.png" alt="GitHub">
+                    </a>
+                    <a href ="https://www.linkedin.com/in/eduardo-ribeiro-b56a81372/" target="_blank">
+                        <img src="../Images/linkedin.jpg" alt="LinkedIn">
+                    </a>
+                    <a href ="https://discord.com/users/556793263714205696" target="_blank"  >
+                        <img src="../Images/discord.png" alt="Discord">
+                    </a>
+                    <a href ="https://www.instagram.com/dudu.wlcode/" target="_blank" >
+                        <img src="../Images/insta.jpeg" alt="Instagram">
+                    </a>
+                </div>
+
+            </div>
+        </nav>
+        <header>
+            <img>
+        </header>
+        <footer>
+
+        </footer>
+    </body>
+
+</html>

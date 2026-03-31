@@ -1,0 +1,122 @@
+body{
+    background: url('../Images/fundo.png');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    font-family: 'Arial', sans-serif;
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    font-size: 28px;
+    top: 52px;
+    left:50px;
+    position: absolute;
+}.nav-links a {
+    color: rgb(189, 187, 187);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}.nav-links a:hover {
+    transform: scale(1.1);
+    color: rgba(1, 205, 35, 0.808);
+    transition: all 0.3s ease;
+}
+
+.nav-links-static {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    font-size: 30px;
+    top: 50px;
+    left:150px;
+    position: absolute;
+}.nav-links-static a {
+    color: rgba(1, 205, 35, 0.808);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.login-box{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 500px;
+    height: 300px;
+    margin-left: 42px;
+    margin-top: 190px;
+}.login-box input{
+    background-color: rgba(12, 255, 12, 0.134);
+    color: rgb(198, 198, 198);
+    border-radius: 5px;
+    height: 50px;
+    font-size: 18px;
+    width: 468px;
+    padding-left: 10px;
+    padding-right: 50px;
+}.login-box input:focus{
+    background-color: rgba(12, 255, 12, 0.2);
+    border-color: rgba(1, 205, 35, 0.808);
+    outline: none;
+}.login-box button{
+    border-radius: 6px;
+    width: 530px;
+    margin-top: 50px;
+    height: 48px;
+    justify-content: center;
+    text-align: center;
+    font-size: 22px;
+    background-color: rgba(3, 110, 20, 0.7);
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-color: rgb(80, 133, 1);
+}.login-box button:hover{
+    background-color: rgba(3, 110, 20, 0.9);
+    transform: scale(1.01);
+}.login-box img{
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    top: 389px;
+    left: 537px;
+    cursor: pointer;
+    opacity: 1.0;
+    color: black;
+}.login-box img:hover{
+    opacity: 1.0;
+}.LogoLiberty
+{
+    width: fit-content;
+    height: 600px;
+    rotate: -15deg;
+    position: absolute;
+    top: 50px;
+    margin-left: 900px;
+    opacity: 1.0;
+    pointer-events: none;
+}
+
+.social-icons{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    width: fit-content;
+    margin-top:150px;
+    margin-left:176px;
+}.social-icons img{
+    width: 35px;
+    height: 35px;
+    opacity: 1.0;
+    border-radius: 10px;
+}.social-icons a {
+    border-radius: 20px;
+    color: rgb(189, 187, 187);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}.social-icons a:hover {
+    transform: scale(1.1) rotate(-15deg);
+    transition: all 0.3s ease;
+}

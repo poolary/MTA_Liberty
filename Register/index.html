@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <meta charset="UTF-8">
+    <meta name ="Login" content="Login">
+    <meta name="author" content="Poolary">
+    <meta name="Description" content="Login page made by Poolary, a back-end developer.">
+    <head>
+        <title>Register</title>
+        <link rel="icon" href="../Images/meio-simbolo-liberty.png" type="image/png">
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js"></script>
+    </head>
+
+    <body>
+        <nav>
+            <div class="nav-links" >
+                <a href="../LoginPart/index.html">Login</a>
+            </div>
+            <div class="nav-links-static">
+                <a href="index.html">Register</a>
+            </div>
+                
+            <div>
+                <p class ="DoLogin"></p>
+                <p style =
+                "color: rgb(164, 164, 164); 
+                font-size: 19px;
+                position: relative;
+                left: 42px;
+                top: 150px;">
+            To get started, fill in your details below and create your account.
+            </div>
+
+            <div>
+                <form id="register-form" action="#" onsubmit="register(event)">
+                    <div class ="login-box">
+                        <input type="text" id="name" name="name" placeholder="Username">
+                        <img src="../Images/contatin.png" alt="Name Icon" id="nameIcon" style="top: 252px; left: 537px; pointer-events: none; ">
+                        <input type="email" id="email" name="email" placeholder="Email" >
+                        <img src="../Images/mailzin.png" alt="Email Icon" id="emailIcon" style="top: 320px; left: 537px; pointer-events: none; ">
+                        <input type="password" id="password" name="password" placeholder="Password">
+                        <img src="../Images/eye-fill.svg" alt="Show Password" id="togglePassword" onclick="show()">
+                        <button type="submit" onclick="register()">Register</button>
+                    </div>
+                </form>
+
+                
+                <img src="../Images/LogoLiberty.png" alt="Liberty" class="LogoLiberty" >
+
+                <div class = "social-icons">
+                    <a href ="https://github.com/poolary" target="_blank">
+                        <img src="../Images/github.png" alt="GitHub">
+                    </a>
+                    <a href ="https://www.linkedin.com/in/eduardo-ribeiro-b56a81372/" target="_blank">
+                        <img src="../Images/linkedin.jpg" alt="LinkedIn">
+                    </a>
+                    <a href ="https://discord.com/users/556793263714205696" target="_blank"  >
+                        <img src="../Images/discord.png" alt="Discord">
+                    </a>
+                    <a href ="https://www.instagram.com/dudu.wlcode/" target="_blank" >
+                        <img src="../Images/insta.jpeg" alt="Instagram">
+                    </a>
+                </div>
+
+            </div>
+        </nav>
+        <header>
+            <img>
+        </header>
+        <footer>
+
+        </footer>
+    </body>
+
+</html>
